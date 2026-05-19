@@ -1,13 +1,12 @@
-# 2026，治电十七年 —— 求真，务实，坚韧，无畏 <a href="https://profile-counter.glitch.me/klren0312/count.svg"><img src="https://profile-counter.glitch.me/klren0312/count.svg" /></a>
+# 2026，治电十七年 —— 求真，务实，坚韧，无畏</a>
 # 2026，ZZES 17th -- Truth-seeking, pragmatic, tenacious, Fearless
+
+<img width="5692" height="2610" alt="治电2021新图标" src="https://github.com/user-attachments/assets/95f397de-1652-491c-85e2-1da9164df39b" />
 
 
 <summary><b>🔎 Github 详情</b></summary>
 <p align="center"><img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=klren0312&theme=github_dark" alt="klren0312" align = "center"/></p>
 
-  <summary><b>⚡ Github 统计</b></summary>
-<p align="center"><img height="180em" src="https://github-readme-stats.vercel.app/api?username=klren0312&hide_border=true&count_private=true&show_icons=true&theme=radical" alt="klren0312" align = "center"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=klren0312&show_icons=true&locale=en&layout=compact&hide_border=true&theme=radical" alt="klren0312" align = "center"/></p>
 
 
 ## :computer: 相关技术
