@@ -1,5 +1,7 @@
-# 2026，治电十七年 —— 求真，务实，坚韧，无畏</a>
-# 2026，ZZES 17th -- Truth-seeking, pragmatic, tenacious, Fearless
+# 2027，治电十八年 —— 求真，务实，坚韧，无畏</a>
+# 2027，ZZES 18th -- Truth-seeking, pragmatic, tenacious, Fearless
+
+# 治电九年计划第二年，末世降临，治电永存
 
 <img width="5692" height="2610" alt="治电2021新图标" src="https://github.com/user-attachments/assets/95f397de-1652-491c-85e2-1da9164df39b" />
 
